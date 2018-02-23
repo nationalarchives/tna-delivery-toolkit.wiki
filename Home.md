@@ -2,4 +2,4 @@
 Welcome to the tna-delivery-toolkit wiki!
 
 
-Link to [[test document|https://github.com/nationalarchives/tna-delivery-toolkit/blob/master/wiki-documents/tna-github-wiki-test.docx]]
+Link to [[https://github.com/nationalarchives/tna-delivery-toolkit/blob/master/wiki-documents/tna-github-wiki-test.docx]]
