@@ -20,5 +20,5 @@ Budget, if any
 ##Unmet User needs   	
 ##Impact of doing nothing
 
-Download template[[https://github.com/nationalarchives/tna-delivery-toolkit/blob/master/wiki-documents/tna-github-wiki-test.docx]]
+Download template[[https://github.com/nationalarchives/tna-delivery-toolkit/blob/master/Delivery%20toolkit%20-%20Brief.docx]]
 
