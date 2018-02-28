@@ -11,7 +11,7 @@ This repository provides several resources to help delivery teams at The Nationa
 
 It is a living, open tool to which all can contribute and is regularly reviewed and refined to ensure it reflects emerging industry best practice. We welcome any and all feedback to be submitted either as a pull request or issue.   
 
-**What's included? **   
+**What's included?**     
 The primary components of this toolkit are:                                                                                                            
 1.	a high-level description of the delivery process 
  * Brief
@@ -29,12 +29,12 @@ The primary components of this toolkit are:
  * Testing Plan 
  * GO LIVE list
 
-What's not included?
+**What's not included?**  
 This guide is focused on improving the delivery, not on a specific planning technique, or ways to prioritise a backlog or promoting new featuring or new product development.
 
 Supplemental material
  *an introduction to TNA Product Lifecycle [ link to it] ;
- * an introduction to progressive enhancement in live services [link to it]
+ *an introduction to progressive enhancement in live services [link to it]
  *Information for developers are available  ……..
 
 
